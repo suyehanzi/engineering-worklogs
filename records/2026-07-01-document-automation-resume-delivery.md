@@ -1,5 +1,9 @@
 # 2026-07-01 Document Automation and Resume Delivery
 
+将表格来源数据映射到交付模板并保留格式；以 Markdown 维护中英文内容，生成 PDF 后检查中文显示、照片、分页与可打印的 GitHub 链接，最后合并双语文件。
+
+[返回记录索引](README.md) · [工作记录方法](../docs/WORKLOG-METHOD.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.

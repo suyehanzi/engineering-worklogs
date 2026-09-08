@@ -1,5 +1,9 @@
 # 2026-06 Automation Export Workflow
 
+> Synthetic format example only. Dates, actions, and verification entries are illustrative, not a record of a completed project.
+
+[Example source index](README.md)
+
 ## Goal
 
 Document a safe, local-first pattern for turning browser automation output into structured files.

@@ -1,5 +1,9 @@
 # 2026-05-08 AI Service Routing and Account Workflow
 
+定位客户端接入路径不匹配的问题，调整路由后请求恢复；随后整理网页入口、模型选项和使用限制。文中的按用户分隔方案属于当时规划，与已确认的请求结果分开阅读。
+
+[返回记录索引](README.md) · [相关工具配置案例](../docs/cases/ai-tooling-paysys.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.

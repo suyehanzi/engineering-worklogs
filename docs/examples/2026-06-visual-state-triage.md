@@ -1,5 +1,9 @@
 # 2026-06 Visual-State Triage Prototype
 
+> Synthetic format example only. This is not a completed project or prototype. Dates, actions, and verification entries are illustrative.
+
+[Example source index](README.md)
+
 ## Goal
 
 Explore how a small AI-assisted workflow could turn unclear UI behavior into a clearer bug report draft.

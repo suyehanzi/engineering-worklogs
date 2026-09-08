@@ -1,59 +1,51 @@
-# YYYY-MM-DD Engineering Worklog
+# YYYY-MM-DD 工作日志 | Engineering Worklog
 
-> Public note template. Replace private details with general descriptions before sharing.
+> 填写有依据的实际工作。示例提示不代表已完成；公开前按资料规则复核。
 
-## Goal
+## 来源与状态 | Source And Status
 
-- What I intended to move forward today.
+填写记录来源、任务状态和原工作日期。若为后续补录，说明补录日期；不确定的字段保留待确认。
 
-## Timeline
+## 任务目标 | Goal
 
-- `09:30` Started by reviewing the current issue and recent notes.
-- `10:15` Implemented the first small change.
-- `11:20` Ran verification and recorded the result.
+写清需要解决的问题和预期交付。简单任务用一两句话即可。
 
-## What Changed
+## 处理过程 | Work Performed
 
-- Area:
-- Files or systems:
-- User-facing behavior:
-- Non-user-facing behavior:
+| 时间或阶段 | 实际操作 | 观察结果 |
+| --- | --- | --- |
+| 待填写 | 待填写 | 待填写 |
 
-## Evidence
+只保留影响结果的步骤。没有具体时间依据时使用阶段名称，不补造精确时间。
 
-- Command or check:
-- Expected result:
-- Actual result:
-- Screenshot or artifact:
+## 改动与交付 | Changes And Delivery
 
-## Decisions
+说明修改范围、可见行为或交付内容。公开链接应指向允许分享的材料。
 
-- Decision:
-- Why:
-- Trade-off:
+## 验证记录 | Verification
 
-## Accessibility / Review Notes
+| 检查内容 | 预期结果 | 实际结果 | 可公开材料 |
+| --- | --- | --- | --- |
+| 待填写 | 待填写 | 未执行或待填写 | 无或可公开链接 |
 
-- Visible state:
-- Text alternative or written context:
-- Recovery path:
-- What another teammate can verify without a live explanation:
+没有执行的检查保留为计划；测试通过、部署完成和客户实际可用分别记录。
 
-## Problems
+## 判断与取舍 | Decisions
 
-- Blocker:
-- Current hypothesis:
-- Next test:
+说明采用某种处理方式的依据，以及仍需验证的假设。
 
-## Next Actions
+## 问题与后续行动 | Open Issues
 
-- [ ] Follow-up item
-- [ ] Verification item
-- [ ] Documentation item
+- [ ] 写明未完成事项及下一步
+- [ ] 写明仍需执行的检查
 
-## Private Details Removed
+## 同步与补录 | Sync And Backfill
 
-- [ ] No secrets, tokens, cookies, or keys
-- [ ] No customer or personal identifiers
-- [ ] No full internal URLs, server IPs, or private file paths
-- [ ] No employer, client, or partner names unless approved
+按需记录设备来源类别、当次同步结果和补录关系。普通维护信息不混入主要工作过程。
+
+## 公开前复核 | Publication Review
+
+- [ ] 已完成结果与计划分开
+- [ ] 已移除私人身份、业务和部署信息
+- [ ] 链接与附件可以公开
+- [ ] 已按实际情况执行文本检查

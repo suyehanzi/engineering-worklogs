@@ -1,5 +1,9 @@
 # 2026-05 Cross-Device Worklog Sync
 
+> 真实日志脱敏摘录。保留原路径，来源不因 examples 目录名而改变。
+
+[真实记录索引](../../records/README.md) · [同步与补漏案例](../cases/worklog-sync-review.md)
+
 ## Goal
 
 Bring a new local machine into an existing GitHub-based worklog workflow while keeping each device's records current and reviewable.

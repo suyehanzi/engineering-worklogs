@@ -1,5 +1,9 @@
 # 2026-06 Multi-Machine Backfill Review
 
+> 真实日志脱敏摘录。记录了跨设备回查、原日期补录和维护噪声过滤。
+
+[真实记录索引](../../records/README.md) · [同步与补漏案例](../cases/worklog-sync-review.md)
+
 ## Goal
 
 Keep daily worklogs accurate when work happens across a local Mac, a Windows machine, and a cloud machine, including sessions that continue across calendar dates.

@@ -1,5 +1,9 @@
 # 2026-06 Text-First Handoff
 
+> Synthetic format example only. Dates, actions, and verification entries are illustrative, not a record of a completed project.
+
+[Example source index](README.md)
+
 ## Goal
 
 Practice a handoff format that lets another engineer continue without a live meeting.

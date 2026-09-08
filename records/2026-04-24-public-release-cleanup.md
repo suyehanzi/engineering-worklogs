@@ -1,5 +1,9 @@
 # 2026-04-24 Public Release Cleanup and Admin Workflow
 
+整理公开配置与发布材料，并处理移动端后台审批后难以找到刚操作条目的问题。将临时置顶保留在界面状态中，刷新后恢复原排序，避免影响持久化数据顺序。
+
+[返回记录索引](README.md) · [相关部署实践](../docs/cases/ai-tooling-paysys.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.

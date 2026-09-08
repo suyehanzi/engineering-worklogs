@@ -1,5 +1,9 @@
 # 2026-05-24 Remote Cleanup and Automation Failure Record
 
+清理停用的远程服务和临时访问，并保留一次自动化任务在浏览器启动阶段失败的记录。失败后没有确认发布成功，后续排查从已知失败阶段继续。
+
+[返回记录索引](README.md) · [失败记录与过滤规则](../docs/WORKLOG-METHOD.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.
@@ -43,7 +47,7 @@ The main working rule was to keep permissions narrow and keep failure evidence v
 
 - Service files and temporary directories were checked after cleanup.
 - The messaging gateway recommendation avoided exposing a local port.
-- The scheduled job produced no publish summary, which showed it failed before the operational step.
+- The worklog recorded a browser-launch failure, and no later publishing result was confirmed. The missing publish summary alone would not establish the failure stage.
 - The worklog separated automation failure evidence from unrelated task details.
 
 ## Decisions

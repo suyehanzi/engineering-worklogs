@@ -1,171 +1,76 @@
-# Engineering Worklogs
+# Engineering Worklogs | 工程实践与工作记录
 
-Public, sanitized engineering worklog records and templates for async collaboration, accessibility, and project review.
+钱程 · [GitHub github.com/suyehanzi](https://github.com/suyehanzi) · [English](README.en.md)
 
-This repository shows how I turn real work into reviewable written records while removing private context. It is not my full private daily log archive.
+我独立开展客户技术支持与工具配置服务，也在工作中编写程序处理 Excel 数据、搭建自动化流程。这里整理实际工作中的问题、处理步骤、结果和复盘，重点展示 **项目与客户运行、技术故障排查、AI 工具配置与交付** 三个方向。
 
-## Quick Review
+## 先看这三段经历
 
-If you are reading this from a resume or interview context, start with these three things:
+| 方向 | 具体做过什么 | 阅读入口 |
+| --- | --- | --- |
+| 项目与客户运行 | 以个人工作室形式一人维护 50+ 客户，累计服务数百名客户，承担需求整理、配置交付和售后处理 | [客户服务与交付过程](docs/cases/customer-operations.md) |
+| 技术故障排查 | 排查指纹浏览器在系统代理下仍无法访问的问题，在该客户环境启用 TUN 模式后恢复访问 | [从访问失败到恢复的排查过程](docs/cases/network-troubleshooting.md) |
+| AI 工具配置与交付 | 配置服务接入与使用流程，搭建 PaySys 自托管管理系统，完成云服务器部署和后台管理 | [工具配置与 PaySys 部署实践](docs/cases/ai-tooling-paysys.md) |
 
-- [Record index](records/README.md) for the public real-record excerpts.
-- [Evidence map](docs/EVIDENCE-MAP.md) for the skills each record demonstrates.
-- [Public case studies](docs/CASE-STUDIES.md) for detailed project-style examples.
-- [Worklog method](docs/WORKLOG-METHOD.md) for the process I use to turn messy work into reviewable notes.
+服务规模来自此前经历说明，是历史自述口径；客户台账未公开，不代表当前实时规模。AI 辅助用于部分实现与文档整理，需求判断、配置检查和交付验收结合实际结果完成。
 
-The repository is written in a public-safe way. It keeps the operating method, decisions, verification style, and follow-up logic, while removing private names, private links, credentials, raw exports, screenshots, and operational identifiers.
+## 其他具体实践
 
-## Start Here
+| 经历 | 关键问题与处理 | 详细记录 |
+| --- | --- | --- |
+| 多设备工作日志 | 云电脑、Windows 和 Mac 通过 GitHub 错峰同步；每周核查当周记录，补回遗漏任务并过滤无关记录 | [同步与每周补漏](docs/cases/worklog-sync-review.md) |
+| 浏览器自动化 | 处理开发者工具闪退、控制台输入不稳定的问题；另外整理会话请求、JSON 数据和 Markdown / Word 导出流程 | [浏览器排障与数据导出](docs/cases/browser-automation-export.md) |
+| 浏览器扩展 | 为共享使用场景制作聊天记录界面分隔扩展，涉及 Manifest V3、DOM 监听、扩展存储与消息通信 | [扩展实践与作用范围](docs/cases/shared-workspace-extension.md) |
+| Excel 与工作流 | 使用自编程序每月处理上万条 Excel 数据并自动分类；协助同事建立资料流转与内容整理流程 | [相关的表格生成记录](records/2026-06-10-spreadsheet-automation-desktop-rebuild.md) |
+| Apple 使用体验 | 重度使用 macOS、iPhone 和 iPad，观察到字幕卡死、字幕样式和通话打字卡顿等问题 | [使用观察与复现信息](docs/cases/apple-usability.md) |
 
-The most useful record excerpts are listed first:
+表格生成记录展示一次具体任务；每月数据量来自工作经历说明，二者不作为同一项测量结果。Apple 页面保留使用观察，系统版本和复现条件仍需补充。
 
-- [Record index](records/README.md)
-- [2026-04-24 Public release cleanup and admin workflow](records/2026-04-24-public-release-cleanup.md)
-- [2026-05-08 AI service routing and account workflow](records/2026-05-08-ai-service-routing-workflow.md)
-- [2026-05-11 Cross-device GitHub sync and troubleshooting](records/2026-05-11-cross-device-github-sync.md)
-- [2026-05-24 Remote cleanup and automation failure record](records/2026-05-24-remote-cleanup-automation-record.md)
-- [2026-06-10 Spreadsheet automation and desktop rebuild](records/2026-06-10-spreadsheet-automation-desktop-rebuild.md)
-- [2026-07-01 Document automation and resume delivery](records/2026-07-01-document-automation-resume-delivery.md)
+## 真实记录入口
 
-中文说明：这里放的是脱敏后的真实记录摘录。完整私人日志不公开，但这些摘录保留了任务目标、处理过程、验证结果、问题和后续行动，方便招聘方快速判断我的工作方式。
+[完整记录索引](records/README.md) · [能力与材料对应表](docs/EVIDENCE-MAP.md) · [全部案例](docs/CASE-STUDIES.md)
 
-## What A Reviewer Can Judge
+以下材料保留了日期和处理过程，可以直接阅读：
 
-This repository is intended to show practical working ability, not only note-taking. The records demonstrate:
+- [2026-05-08 服务接入失败排查与客户使用流程](records/2026-05-08-ai-service-routing-workflow.md)
+- [2026-05-11 新设备接入 GitHub 与网络问题处理](records/2026-05-11-cross-device-github-sync.md)
+- [2026-06 多设备记录回查与遗漏补齐](docs/examples/2026-06-multi-machine-backfill-review.md)
+- [2026-06-10 Excel 脚本生成与 macOS 启动环境排障](records/2026-06-10-spreadsheet-automation-desktop-rebuild.md)
+- [2026-05-24 远程清理与浏览器启动阶段的自动化失败](records/2026-05-24-remote-cleanup-automation-record.md)
 
-- turning vague tasks into goals, steps, evidence, and next actions
-- maintaining written context across cloud machines, Windows machines, and Mac devices
-- using GitHub as a durable sync and review surface
-- checking public safety before publishing any work note
-- describing technical troubleshooting without exposing private customer context
-- writing handoff material that can be reviewed asynchronously
-- using automation where it reduces repeated work, while recording failure stages when automation breaks
+| 材料类型 | 可以看到什么 | 证据范围 |
+| --- | --- | --- |
+| 真实日志摘录 | 日期、处理顺序、当时记录的结果与后续行动 | 从私人日志脱敏整理，原始业务数据不公开 |
+| 经历整理 | 背景、个人承担的工作、技术思路与结果 | 综合此前经历说明，不额外编造日期或测试结果 |
+| 仓库文件 | 模板、PowerShell 脚本和 GitHub Actions 配置 | 可以直接审阅代码；自动检查不等于验证历史项目或业务指标 |
 
-## 中文速览
+`docs/examples/` 中有两篇标明来源的真实摘录，其余是格式示例；[目录说明](docs/examples/README.md)逐项区分。
 
-这个仓库适合招聘方快速看三件事：
+## 工作记录方法
 
-- 我如何把复杂任务拆成目标、步骤、证据和后续行动
-- 我如何在多设备、多系统环境下保持工作记录同步
-- 我如何在公开展示和隐私保护之间做安全边界
+日常保留任务背景、关键处理、验证结果和待办；跨设备同步前后检查差异；每周集中核查当周记录，将遗漏任务补到原发生日期，并过滤没有业务意义的工具自修复和重复记录。
 
-这里不是完整私人工作日志，也不是客户项目原始材料。它是公开可读版本，保留工作方法和复盘颗粒度，删除敏感信息。
+[详细方法与完成标准](docs/WORKLOG-METHOD.md) · [工作日志模板](TEMPLATE.md) · [公开资料规则](docs/POLICY.md)
 
-## Why This Exists
+## 检查与维护
 
-I am Deaf and work best with durable written context. A clear worklog helps me and my teammates keep decisions, evidence, trade-offs, and next actions reviewable after a meeting or coding session ends.
-
-The goal is simple:
-
-- record what changed
-- preserve useful evidence
-- make handoff easy
-- avoid unrecorded assumptions
-- keep sensitive data out of public notes
-
-## What This Repository Shows
-
-- A visible set of sanitized real-record excerpts.
-- A reusable daily worklog template.
-- A safety policy for public or forwardable engineering notes.
-- Synthetic example logs that show the format without exposing real projects.
-- A reviewer-facing evidence map that links records to practical skills.
-- Public-safe case studies for browser automation, extension work, support operations, and Apple usability notes.
-- A written method for turning rough task history into clean, public-safe logs.
-- A PowerShell checker that blocks common secret, credential, URL, IP, and private-context patterns.
-- A GitHub Actions workflow that runs the checker on every push and pull request.
-
-## Repository Structure
-
-```text
-.
-├── README.md
-├── TEMPLATE.md
-├── records/
-│   ├── README.md
-│   ├── 2026-04-24-public-release-cleanup.md
-│   ├── 2026-05-08-ai-service-routing-workflow.md
-│   ├── 2026-05-11-cross-device-github-sync.md
-│   ├── 2026-05-24-remote-cleanup-automation-record.md
-│   ├── 2026-06-10-spreadsheet-automation-desktop-rebuild.md
-│   └── 2026-07-01-document-automation-resume-delivery.md
-├── docs/
-│   ├── POLICY.md
-│   ├── CASE-STUDIES.md
-│   ├── EVIDENCE-MAP.md
-│   ├── WORKLOG-METHOD.md
-│   └── examples/
-│       ├── 2026-05-cross-device-worklog-sync.md
-│       ├── 2026-06-multi-machine-backfill-review.md
-│       ├── 2026-06-visual-state-triage.md
-│       ├── 2026-06-automation-export.md
-│       └── 2026-06-text-first-handoff.md
-├── scripts/
-│   └── check-public-worklogs.ps1
-└── .github/
-    └── workflows/
-        └── check.yml
-```
-
-## Safety Boundary
-
-The public format intentionally excludes:
-
-- passwords, tokens, cookies, API keys, private keys, and session values
-- customer names, real user records, payment details, or account identifiers
-- full internal URLs, server IPs, device names, and private paths
-- employer, client, or partner information that has not been approved for public sharing
-- screenshots, logs, or exported files copied from a private system
-
-When a detail is useful but private, write the general shape instead:
-
-```text
-Bad: refreshed the full internal admin link with the real token value
-Good: refreshed the internal admin workflow and verified the visible status update
-```
-
-## Suggested Daily Flow
-
-1. Start with the goal.
-2. Write a time-ordered timeline.
-3. Capture decisions and trade-offs.
-4. List changed files or systems at a high level.
-5. Add verification evidence that can be repeated.
-6. Record blockers without exposing private context.
-7. End with next actions.
-8. Run the public safety checker before sharing.
-
-## Run The Checker
-
-On macOS or Linux with PowerShell installed:
+在仓库根目录使用 PowerShell 运行已有检查脚本：
 
 ```powershell
 pwsh ./scripts/check-public-worklogs.ps1
 ```
 
-On Windows PowerShell:
+Windows PowerShell 也可运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\check-public-worklogs.ps1
 ```
 
-The checker reports file paths and rule names only. It avoids printing the matched line so that accidental secrets are not copied into CI logs.
+[GitHub Actions](https://github.com/suyehanzi/engineering-worklogs/actions/workflows/check.yml) 在 push 和 pull request 时执行检查。脚本检查常见敏感模式，只报告文件、行号和规则名；它有明确的扫描范围和排除项，发布前仍需人工复核内容。
 
-GitHub Actions runs the same checker automatically for pushes and pull requests.
+## 沟通说明
 
-## 中文说明
-
-这是一个脱敏后的公开工作日志方法仓库，不是真实私人日志全集。
-
-它展示的是：
-
-- 我如何记录工程目标、时间线、修改内容和验证结果
-- 我如何把上下文写清楚，方便异步协作
-- 我如何把真实工作日志整理成可公开的脱敏摘录
-- 我如何避免把密码、token、客户信息、内部地址、服务器信息和私人路径写进公开材料
-- 我如何用脚本检查日志是否适合公开
-
-对我来说，文字优先不是额外负担，而是一种无障碍协作方式。它让重要决策和证据在沟通结束后仍然可以被复核。
+由于本人为聋人，希望面试和工作沟通使用书面问题、共享文档、文字问答和异步补充。我通过文档、代码与结构化记录说明问题和推进协作。
 
 ## License
 

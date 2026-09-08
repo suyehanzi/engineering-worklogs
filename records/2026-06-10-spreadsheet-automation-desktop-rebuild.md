@@ -1,5 +1,9 @@
 # 2026-06-10 Spreadsheet Automation and Desktop Rebuild
 
+通过脚本重生成工作簿，核对公式和汇总；另一次桌面应用排障定位到 macOS 终端与 GUI 启动环境不同，调整当前会话环境后重建并检查可见状态。
+
+[返回记录索引](README.md) · [相关工作流实践](../docs/cases/ai-tooling-paysys.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.

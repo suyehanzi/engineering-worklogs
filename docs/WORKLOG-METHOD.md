@@ -1,76 +1,80 @@
-# Worklog Method
+# 工作日志方法 | Worklog Method
 
-This document explains the method behind the public records. The goal is to make work reviewable without relying on memory, spoken explanation, or private screenshots.
+[首页](../README.md) · [实际同步与补漏案例](cases/worklog-sync-review.md) · [模板](../TEMPLATE.md)
 
-## Operating Principle
+这套方法服务于跨设备工作和书面协作。记录应让下一次处理任务的人知道目标、关键变化、结果和下一步，尤其保留会影响判断的失败和未完成事项。
 
-A useful worklog is not a diary. It should answer practical questions:
+## 每日记录
 
-- What was the goal?
-- What changed?
-- Why did this path make sense?
-- How was the result checked?
-- What failed or remained uncertain?
-- What should another person do next?
-- What private details were removed before sharing?
+1. 从具体任务开始，写清希望完成的事情。
+2. 记录影响结果的关键处理步骤，保留有依据的时间信息。
+3. 区分实际观察、原因判断和待验证猜测。
+4. 写明做过的检查及结果，没有执行的检查保留为待办。
+5. 记录未解决问题、交付状态和后续行动。
+6. 将普通同步状态、重复尝试等维护细节放到独立区域。
 
-## Daily Capture Flow
+不要求每个小任务都写成长报告。简单任务保留目标、结果和必要的验证即可；跨设备或多次排障的任务需要更完整的处理过程。
 
-1. Start from the current task or issue.
-2. Write the goal in one or two sentences.
-3. Record the important sequence of work, especially decisions and repair attempts.
-4. Keep commands and outputs only when they are safe and useful.
-5. Summarize verification in plain language.
-6. List problems separately from completed work.
-7. End with next actions.
-8. Before publishing, rewrite private context into public-safe descriptions.
+## 跨设备同步
 
-## Weekly Review Flow
+已有实践在云电脑、Windows 和 Mac 间通过 GitHub 错峰更新。错峰减少同时写入的机会，但不能自动消除冲突。
 
-The private workflow also uses a weekly review step:
+以下是根据实践整理的操作顺序：
 
-- scan the current week's notes
-- find missing work that was solved but not recorded clearly
-- merge duplicate or noisy notes
-- remove irrelevant small tool self-repair details
-- add follow-up actions when a task needs later checking
-- keep local notes synchronized across machines through GitHub
+| 阶段 | 需要检查的内容 | 完成依据 |
+| --- | --- | --- |
+| 开始工作前 | 本地未同步改动、远端更新、当前设备是否可访问 | 已看过差异，知道当前记录来自哪里 |
+| 记录任务时 | 原工作日期、设备来源、是否已有相同任务 | 新内容不重复、不覆盖其他来源 |
+| 推送前 | 变更内容、未解决冲突、是否混入无关材料 | 已复核要同步的记录 |
+| 同步后 | 推送结果和本地状态 | 当次同步完成，有明确的检查结果 |
+| 网络异常时 | 失败阶段、未推送内容、后续重试安排 | 保留本地工作，明确尚未同步 |
 
-The public repository contains excerpts from that process, not the full private archive.
+新设备网络回退的历史过程见 [2026-05 同步记录](examples/2026-05-cross-device-worklog-sync.md)。出现内容冲突时先比对双方改动，不以覆盖其中一份来代替核对。
 
-## Redaction Method
+## 每周回顾
 
-The redaction process keeps the engineering shape and removes the private surface.
+每周选定一天，集中核查当周的任务与记录。已有日期文件仍需检查，因为跨日期会话和其他设备的补写可能晚于任务本身。
 
-| Keep | Remove or generalize |
+1. 确定本次覆盖的日期范围和已能访问的设备记录。
+2. 对照任务背景、处理过程、变更和结果，查找未记入的工作。
+3. 合并属于同一任务的重复内容，保留新增决定或结果。
+4. 将有依据的漏项补回原发生日期，同时保留此次补录说明。
+5. 没有把握的日期或结果标为待确认，不填入猜测。
+6. 汇总未完成事项，保留下一步处理方式。
+7. 完成同步，再确认哪些记录已经更新、哪些仍需补齐。
+
+此前实践已补齐过漏记工作，见 [多设备补漏摘录](examples/2026-06-multi-machine-backfill-review.md)。这里提供的是工作规则说明，不代表公开仓库部署了每周扫描服务。
+
+## 过滤规则
+
+| 记录情况 | 处理方式 |
 | --- | --- |
-| Task goal | Private names and contact details |
-| Technical category | Internal links and environment values |
-| Failure stage | Credentials, tokens, cookies, session values |
-| Verification result | Raw screenshots, exports, and copied logs |
-| Decision and trade-off | Customer records and private account details |
-| Next action | Local machine paths and device identifiers |
+| 真实工作目标、交付内容和验证结果 | 保留 |
+| 影响交付的工具故障或自动化失败 | 保留失败阶段与后续处理 |
+| 无业务影响的工具自修复 | 从主要工作记录中过滤 |
+| 没有新结论的重复尝试 | 合并 |
+| 普通同步成功和仓库维护信息 | 放到维护区域 |
+| 与工作无关的内容 | 不收入工程记录 |
 
-Good public notes should still be useful after redaction. If removing private details makes a note meaningless, it should stay private.
+[自动化失败摘录](../records/2026-05-24-remote-cleanup-automation-record.md)展示了为什么失败也需要记录。过滤噪声不等于只展示成功。
 
-## What Gets Filtered Out
+## 公开整理
 
-Not every private note belongs in a public repository. These are filtered out:
+公开版本保留任务目标、技术问题、关键决策和结果摘要。私人联系信息、凭据、部署值和原始业务材料按[公开规则](POLICY.md)移除或概括。
 
-- tiny tool self-repair notes that do not explain a real task
-- repeated notes with no new decision or result
-- private customer details
-- raw operational records
-- fragments that cannot be made useful without private context
-- tasks that are still active or uncertain
+历史摘录维持原事件日期；本次整理中新补充的方法、解释或回顾要明确其性质。新的检查计划不能放进历史“验证结果”，没有执行证据的事项也不标记为完成。
 
-## Why This Helps Work
+`Evidence` 段落说明当时如何检查，不代表原始输出已公开。仓库脚本能审阅，私人项目仍需单独提供可公开实现或演示才能进一步核验。
 
-This method reduces repeated explanation. It also makes asynchronous collaboration easier because a teammate or reviewer can inspect the record later and understand:
+## 一条记录何时可交接
 
-- the task background
-- the route taken
-- the observed evidence
-- the unresolved risk
-- the next concrete step
+- 读者能理解任务目标和实际改动。
+- 已完成结果与未完成事项分开。
+- 关键判断有观察或检查依据。
+- 失败和下一步处理足够明确。
+- 原工作日期和补录关系清楚。
+- 公开材料已人工复核，并执行适用的文本检查。
 
+## English Summary
+
+Capture meaningful work, distinguish observations from hypotheses, and record what was actually checked. Use staggered GitHub synchronization with explicit status checks. Review the week for missing or duplicate tasks, preserve original work dates, and retain failures that affect delivery. Public excerpts keep the reasoning while removing private context; proposed checks remain separate from completed verification.

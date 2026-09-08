@@ -1,5 +1,9 @@
 # 2026-05-11 Cross-Device GitHub Sync and Troubleshooting
 
+为新设备接入 GitHub 工作日志，处理默认 SSH 网络路径受阻的问题，并确认仓库本地可读。后文的每周回顾是后来补充的方法，不能视为全部在本日完成。
+
+[返回记录索引](README.md) · [同步与每周补漏案例](../docs/cases/worklog-sync-review.md)
+
 ## Source
 
 Sanitized real-record excerpt from a private daily worklog.
@@ -39,7 +43,7 @@ This record also captures a recurring issue with worklog automation: if a review
 - Confirmed that the worklog repository could be read locally before treating the machine as ready.
 - Kept machine-specific headings so records from different devices could be traced without publishing device identifiers.
 - Used a report-first cleanup process: list, review, confirm, then delete only approved files.
-- Added a weekly review rule to scan the current week's records and fill missing items that daily automation missed.
+- In a later workflow improvement, added a weekly review rule to scan the current week's records and fill missing items that daily automation missed.
 
 ## Evidence
 
