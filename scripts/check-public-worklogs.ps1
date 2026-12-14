@@ -29,10 +29,10 @@ $skipFiles = @("README.md", "docs/POLICY.md")
 $violations = New-Object System.Collections.Generic.List[string]
 $scriptPath = if ($PSCommandPath) { [IO.Path]::GetFullPath($PSCommandPath) } else { $null }
 
-$files = Get-ChildItem -Path $Root -Recurse -File | Where-Object {
+$files = Get-ChildItem -LiteralPath $Root -Recurse -File | Where-Object {
   $file = $_
   $fullPath = [IO.Path]::GetFullPath($file.FullName)
-  $relativeForSkip = (Resolve-Path -Path $file.FullName -Relative).TrimStart(".", [IO.Path]::DirectorySeparatorChar, [IO.Path]::AltDirectorySeparatorChar)
+  $relativeForSkip = (Resolve-Path -LiteralPath $file.FullName -Relative).TrimStart(".", [IO.Path]::DirectorySeparatorChar, [IO.Path]::AltDirectorySeparatorChar)
   $includeExtensions -contains $file.Extension.ToLowerInvariant() -and
   ($null -eq $scriptPath -or $fullPath -ne $scriptPath) -and
   -not ($skipFiles -contains $relativeForSkip.Replace("\", "/")) -and
@@ -40,8 +40,8 @@ $files = Get-ChildItem -Path $Root -Recurse -File | Where-Object {
 }
 
 foreach ($file in $files) {
-  $relativePath = Resolve-Path -Path $file.FullName -Relative
-  $lines = Get-Content -LiteralPath $file.FullName
+  $relativePath = Resolve-Path -LiteralPath $file.FullName -Relative
+  $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)
 
   for ($i = 0; $i -lt $lines.Count; $i++) {
     foreach ($rule in $rules) {
